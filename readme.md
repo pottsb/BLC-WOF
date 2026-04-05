@@ -1,7 +1,7 @@
 <p align="center">
-  <img src="./example.png" alt="Grafana Dashboard example" />
+  <img src="./example.png" alt="Wheel of Fortune example" />
   <br/>
-  <img src="./example_1.png" alt="Grafana Dashboard example" />
+  <img src="./example_1.png" alt="Wheel of Fortune example" />
 </p>
 
 # About
