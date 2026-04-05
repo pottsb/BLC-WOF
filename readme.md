@@ -20,4 +20,6 @@ java -cp out com.company.Main
 # Limitations
 The wheel animation does not work correctly. I seem to recall this was a threading problem but never got to the bottom of it. <br/>
 The wheel spinning sound duration does not match the animation duration.<br/>
-Score calculation isn't correct.
+Score calculation isn't correct.<br/>
+<br/>
+Project Demo: https://youtu.be/q0ScLrgJSr8
