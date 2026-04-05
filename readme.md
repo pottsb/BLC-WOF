@@ -12,9 +12,8 @@ I achieved a distinction for this work.
 # Requirements
 Java of some flavour. I built and ran this with openjdk version 26.0.2.
 
-# Running
+# Build and Run
 ```sh
-mkdir out
 javac -encoding UTF-8 -d out src/com/company/*.java
 java -cp out com.company.Main
 ```
