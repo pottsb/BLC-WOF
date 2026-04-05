@@ -1,0 +1,8 @@
+<component name="ArtifactManager">
+  <artifact type="jar" build-on-make="true" name="WOF:jar">
+    <output-path>$PROJECT_DIR$/out/artifacts/WOF_jar</output-path>
+    <root id="archive" name="WOF.jar">
+      <element id="module-output" name="WOF" />
+    </root>
+  </artifact>
+</component>
